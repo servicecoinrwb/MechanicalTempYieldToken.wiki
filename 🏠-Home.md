@@ -12,7 +12,7 @@ The MTYLD Vault dApp provides a lightweight front-end to:
 ---
 
 ### 🔗 Live Contracts
-- **Vault:** [`0xed33364f71275E8EA06a85a363Ec5C5a6c9AB880`](https://arbiscan.io/address/0xed33364f71275E8EA06a85a363Ec5C5a6c9AB880)
+- **Vault:** [`0x2fB2b0dD1c17cDF59496322BAfAEcb900275C482`](https://arbiscan.io/address/0x2fB2b0dD1c17cDF59496322BAfAEcb900275C482)
 - **USDC:** [`0xaf88d065e77c8cC2239327C5EDb3A432268e5831`](https://arbiscan.io/token/0xaf88d065e77c8cC2239327C5EDb3A432268e5831)
 - **Network:** Arbitrum One (Chain ID 42161)
 
